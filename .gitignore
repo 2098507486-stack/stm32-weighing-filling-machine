@@ -1,0 +1,16 @@
+**/MDK-ARM/FillingMachine/
+**/MDK-ARM/DebugConfig/
+**/MDK-ARM/RTE/
+*.uvguix.*
+*.uvoptx
+*.lst
+*.log
+*.htm
+*.bak
+*.o
+*.axf
+*.map
+*.hex
+.mxproject
+__pycache__/
+*_结果/
